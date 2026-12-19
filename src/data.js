@@ -9,8 +9,8 @@ export const profile = {
   phone: '+971 58 939 1038',
   email: 'priyadharshini.m2k3@gmail.com',
   linkedin: 'https://www.linkedin.com/in/priyadharshini-manickam/',
-  photo: '/profile.jpg',
-  cv: '/Priyadharshini_Manickam_CV.pdf',
+  photo: `${import.meta.env.BASE_URL}profile.jpg`,
+  cv: `${import.meta.env.BASE_URL}Priyadharshini_Manickam_CV.pdf`,
   summary:
     'Data Analyst with 3+ years of experience across FMCG, real estate, retail and HR, backed by a BSc in Statistics and an MSc in Data Analytics. I build SQL and Python data pipelines, ETL workflows and Power BI / Tableau dashboards that track sales performance, marketing ROI, profitability, workforce metrics and hiring KPIs. Currently at Masafi, I bring the same rigour to recruitment — giving leadership a live, accurate view of hiring across every division.',
 };
